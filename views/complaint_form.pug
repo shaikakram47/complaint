@@ -1,0 +1,15 @@
+extends layout
+
+block content
+  h1= title
+  form(action='/complaints/new' method='POST' class='complaint-form')
+    label(for='name') Full Name
+    input(type='text' name='name' id='name' required)
+
+    label(for='email') Email
+    input(type='email' name='email' id='email' required)
+
+    label(for='complaint') Complaint
+    textarea(name='complaint' id='complaint' rows='5' required)
+
+    button(type='submit') Submit Complaint
